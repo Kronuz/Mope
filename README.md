@@ -13,6 +13,8 @@ It proves itself on the Dining Philosophers, rendered in 3D Studio Max and color
 
 ![A philosopher thinking, hungry, and eating](philosophers.png)
 
+![The semaphore build running in DOSBox: four philosophers thinking, one eating](running.png)
+
 - `semaf.exe`: the philosophers synchronized with semaphores (*semáforos*).
 - `buzones.exe`: the same, with mailboxes (*buzones*).
 - `MTASK.CPP`, `MTASK.H`: the kernel.
