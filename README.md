@@ -1,6 +1,6 @@
 # Mope
 
-![The philosophers' table rendered in 3D Studio Max](screenshot.png)
+![The semaphore build running in DOSBox: four philosophers thinking, one eating](running.png)
 
 A preemptive multitasking kernel for DOS, written from scratch for my Operating Systems
 course in 2000 with Borland C/C++ 3.1. It hooks the timer interrupt (`INT 8`), switches tasks
@@ -13,7 +13,7 @@ It proves itself on the Dining Philosophers, rendered in 3D Studio Max and color
 
 ![A philosopher thinking, hungry, and eating](philosophers.png)
 
-![The semaphore build running in DOSBox: four philosophers thinking, one eating](running.png)
+![The philosophers' table rendered in 3D Studio Max](screenshot.png)
 
 - `semaf.exe`: the philosophers synchronized with semaphores (*semáforos*).
 - `buzones.exe`: the same, with mailboxes (*buzones*).
