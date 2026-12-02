@@ -65,11 +65,11 @@ int DibujaBarra(int x)
 #define COMIENDO   2                  // El filosofo esta comiendo.
 
 #ifdef BUZONES
-  #define PROGRAMA "Muestra el funcionamiento de buzones para el manejo de mutitareas."
+  #define PROGRAMA "Muestra el funcionamiento de buzones para el manejo de multitareas."
   #define BARRAPCX "bbuzon.pcx"
   #define AVISO     -1                  // Buzon de avisos
 #else
-  #define PROGRAMA "Muestra el funcionamiento de semaforos para el manejo de mutitareas."
+  #define PROGRAMA "Muestra el funcionamiento de semaforos para el manejo de multitareas."
   #define BARRAPCX "bsemaf.pcx"
   semaforo mutex=1;                     // exclusion mutua para regiones criticas.
   semaforo s[N];                        // Un semaforo por filosofo.
@@ -244,7 +244,7 @@ void main(int argc, char *argv[])
   if(argc==2) { // Imprimimos ayuda si los argumentos no checan:
     if(argv[1][0]=='/'||argv[1][0]=='-') {
       if(argv[1][1]=='H'||argv[1][1]=='h'||argv[1][1]=='?') {
-	cout<<"\nGMBSoft(C) All right Reserved. Copyright(C) 2000."<<endl;
+	cout<<"\nGMBSoft(C) All rights reserved. Copyright(C) 2000."<<endl;
 	cout<<PROGRAMA<<endl;
 	cout<<"utilizando y resolviendo el problema de la cena de los filosofos."<<endl;
 	cout<<"USO: MTASK [-h|-t]"<<endl;
